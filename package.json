@@ -1,0 +1,49 @@
+{
+  "name": "@arch-kiosk/ialab",
+  "version": "0.1.0",
+  "type": "module",
+  "types": "./dist/index.d.ts",
+  "main": "./ialab.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/ialab.js"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "author": "Lutz Klein",
+  "license": "AGPL-3.0",
+  "prettier": {
+    "semi": true,
+    "trailingComma": "all",
+    "singleQuote": false,
+    "printWidth": 120,
+    "tabWidth": 4
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest --mode development"
+  },
+  "dependencies": {
+    "lit": "^3.3.2",
+    "@arch-kiosk/kiosktsapplib": "^0.3.4"
+  },
+  "devDependencies": {
+    "rollup-plugin-license": "^3.6.0",
+    "@types/ejs": "^3.1.5",
+    "prettier": "^3.8.1",
+    "sass": "^1.97.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vitest": "^4.0.18",
+    "vite-plugin-dts": "^4.5.4",
+    "vite-plugin-html": "^3.2.2"
+  }
+}
