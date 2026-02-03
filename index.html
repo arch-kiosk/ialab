@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Kiosk Lab App</title>
+        <!--suppress HtmlUnknownTarget -->
+        <link rel="stylesheet" href="<%- VITE_KIOSK_BASE_URL %>static/styles.css" />
+        <link rel="stylesheet" href="<%- VITE_KIOSK_BASE_URL %>static/purecss/shoelace/light.css" />
+        <link rel="stylesheet" href="<%- VITE_KIOSK_BASE_URL %>static/kioskshoelacetheme.css" />
+        <style>
+            header {
+                background: lightgrey;
+                padding: 0.5em;
+                margin-bottom: 2em;
+            }
+        </style>
+    </head>
+    <body>
+        <ialab-app id="kiosk-app" showprogress="true"></ialab-app>
+    </body>
+<!--    <script type="module">-->
+<!--        import "@arch-kiosk/kioskuicomponents"-->
+<!--    </script>-->
+    <script type="module" src="/src/app.ts"></script>
+    <script type="module" src="/kioskdevstarter.ts"></script>
+    <script>
+    <!--suppress JSUnresolvedLibraryURL -->
+    <script src="http://localhost:5000/static/scripts/kiosklastscript.js"></script>
+</html>
