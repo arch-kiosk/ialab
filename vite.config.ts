@@ -54,10 +54,10 @@ export default defineConfig(({ command, mode }) => {
             },
         },
         server: {
+            host: true,
             hmr: false,
             fs: {
                 strict: true,
-                host: true,
                 // allow: [searchForWorkspaceRoot(process.cwd()), "../../../static/scripts/kioskapplib"],
             },
         },

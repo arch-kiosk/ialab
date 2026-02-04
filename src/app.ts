@@ -1,7 +1,7 @@
 import { KioskApp } from "@arch-kiosk/kiosktsapplib";
 import { nothing, unsafeCSS } from "lit";
 import { html, literal } from "lit/static-html.js";
-
+import "./kioskeasel"
 // @ts-ignore
 import local_css from "./styles/appstyles.sass?inline";
 
@@ -40,9 +40,15 @@ export class IALabApp extends KioskApp {
             </div>    
             <div id="marker-below-toolbar" class="invisible-marker"></div>`
 
+
     }
     renderApp() {
         return html`
+            <div>
+                <kiosk-easel>
+                    
+                </kiosk-easel>
+            </div>
         `
     }
 
